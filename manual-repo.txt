@@ -1,0 +1,11 @@
+1 ) Create a local folder.
+2 ) Move to that folder and open in  Git Bash.
+3 ) git init 
+4 ) echo "This repo will be used for learning how to deploy a local folder on GitHub." >> README.md
+5 ) echo "#This is our python file" >> day1.py
+6 ) git remote add origin "remote repo url"
+7 ) git add .
+8 ) git status
+9 ) git branch -M main 
+10 ) git commit -m "comments"
+11 ) git push -u origin main
